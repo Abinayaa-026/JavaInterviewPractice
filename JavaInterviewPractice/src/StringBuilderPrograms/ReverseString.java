@@ -1,0 +1,16 @@
+package StringBuilderPrograms;
+
+public class ReverseString {
+
+    public static void main(String[] args) {
+
+        String str = "Hello Java";
+
+        StringBuilder sb = new StringBuilder(str);
+
+        sb.reverse();
+
+        System.out.println("Original: " + str);
+        System.out.println("Reversed: " + sb);
+    }
+}
